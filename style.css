@@ -1,0 +1,91 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+header
+{
+    background-color: purple;
+    color: white;
+    width: 100%;
+    text-align: center;
+}
+form{
+    background:linear-gradient(180deg,rgb(239, 16, 239),purple);
+    color: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 50px;
+    text-align: center;
+    margin-top: 65px;
+    font-family: cursive
+}
+#amount-getter{
+    width: 70%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font-family: cursive;
+    cursor: pointer;
+    text-align: center;
+}
+select{
+    width: 40%;
+    padding: 10px;
+    border-radius: 10px;
+    border:none;
+    outline: none;
+    font-family: cursive;
+    cursor: pointer;
+}
+#From,#To{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 10px;
+}
+#amount-getter,select{
+    transition: opacity 0.3s ease,transform 0.3s ease;
+}
+#amount-getter:hover,select:hover{
+    transform: scale(1.05);
+}
+#convert,#swap{
+    font-family: cursive;
+    background-color: black;
+    color: white;
+    border-radius: 50px;
+    padding: 10px;
+    cursor: pointer;
+    border: 2px solid white;
+    transition: opacity 0.3s ease,transform 0.3s ease , background-color 0.3s ease, color 0.3s ease;
+}
+#convert{
+    margin-top: 20px;
+}
+#swap{
+    padding-left:15px;
+    padding-right: 15px;
+    margin-top: 15PX;
+    margin-right: 5PX;
+}
+#convert:hover,#swap:hover{
+    transform: scale(1.05);
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+}
+#result{
+    margin-top: 10px;
+    background-color: white;
+    color: black;
+    border-radius: 50px;
+    padding: 10px;
+    display: none;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="exchange-rate.png">
+</head>
+<body>
+    <header>
+        <h1>Currency Converter</h1>
+    </header>
+    <form>
+        <input type="number" id="amount-getter" maxlength="10" placeholder="Enter the amount">
+        <div id="selection">
+            <div id="From">
+                <h3>From : </h3>
+                <select id="from">
+                    <option>$ USD</option>
+                    <option>₹ IND</option>
+                    <option>€ EUR</option>
+                    <option>¥ JPY</option>
+                    <option>£ GBP</option>
+                </select>
+            </div>
+            <button id="swap">♻</button>
+            <div id="To">
+                <h3>To : </h3>
+                <select id="to">
+                    <option>$ USD</option>
+                    <option>₹ IND</option>
+                    <option>€ EUR</option>
+                    <option>¥ JPY</option>
+                    <option>£ GBP</option>
+                </select>
+            </div>
+            <button id="convert">convert</button>
+        </div>
+        <div id="result">
+            <h2>1234</h2>
+        </div>
+    </form>
+    
+    <script src="script.js"></script>
+</body>
+</html>
